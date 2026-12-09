@@ -17,9 +17,10 @@ def play_room():
         print("1. Check the door")
         print("2. Look under the table")
         print("3. Look at the window")
-        print("4. Go to the hint system")
+        print("4. Go to the bathroom")
+        print("5. Go to the hint system")
 
-        choice = input("Choose 1, 2, 3 or (4 for hint system): ")
+        choice = input("Choose 1, 2, 3, 4 or (5 for hint system): ")
 
         if choice == "1":
             if has_key:
@@ -48,6 +49,11 @@ def play_room():
             print("The window is too high to reach.")
 
         elif choice == "4":
+            print()
+            print("You found a clue:")
+            print(" Search under the table to find the key.")
+
+        elif choice == "5":
             print()
             print("You must select one of the options displayed to you in order to find the door key, and then use it to exit the room.")
 

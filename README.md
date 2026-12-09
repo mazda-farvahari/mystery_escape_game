@@ -19,7 +19,7 @@ mystery_escape_game/
 │   README.md
 │
 ├───images
-│       demo.gif
+│       sc_mys_game.png
 ```
 
 ## How to Run
