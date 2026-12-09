@@ -1,11 +1,32 @@
 # Mystery Escape Game
-![Static Badge](https://img.shields.io/badge/python-blue?logo=python&logoColor=white)
 
+A simple mystery escape game built with python.
 
-A simple game built with python
+## Features
 
-## Run the Programm
+- Hint system
+- Several sections for continuing the game
+  
+## Requirements
+- Python
+
+## Project Structure
+
+```
+mystery_escape_game/
+│   .gitignore
+│   starter.py
+│   README.md
+│
+├───images
+│       demo.gif
+```
+
+## How to Run
 Run the main file
 ```bash
-python main.py
+python starter.py
 ```
+
+## Screenshot 
+![mystery_escape_game_screenshot](images/sc_mys_game.png)
